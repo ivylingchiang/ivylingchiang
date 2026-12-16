@@ -68,6 +68,7 @@
 | Course | Topics | Repository |
 |---|---|---|
 | Edge AI | Network pruning, quantization (PTQ / QAT), knowledge distillation, ViT token pruning, SmoothQuant | [edge-ai-labs](https://github.com/ivylingchiang/edge-ai-labs) |
+| Computer Vision in Deep Learning | Classical image processing; MLP vs CNN; YOLO detection of medical PPE (CPPE-5) with multi-seed controlled experiments, per-size recall analysis and annotation checks | [ncku-cv-deep-learning](https://github.com/ivylingchiang/ncku-cv-deep-learning) |
 
 > More NCKU coursework will be added at the end of the semester.
 

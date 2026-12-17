@@ -68,7 +68,7 @@
 
 | Course | Topics | Repository |
 |---|---|---|
-| Edge AI | Network pruning, quantization (PTQ / QAT), knowledge distillation, ViT token pruning, SmoothQuant | [edge-ai-labs](https://github.com/ivylingchiang/edge-ai-labs) |
+| Edge AI | Network pruning, quantization (PTQ / QAT), knowledge distillation, ViT token pruning, SmoothQuant | [ncku-edge-ai](https://github.com/ivylingchiang/edge-ai-labs) |
 | Machine Learning | HW1: perceptron learning rule and backpropagation worked by hand (100/100); HW2: Kaggle UAV semantic segmentation, 5th on the final leaderboard; final project: breast cancer pathology segmentation (in progress) | [ncku-machine-learning](https://github.com/ivylingchiang/ncku-machine-learning) |
 | Computer Vision in Deep Learning | Classical image processing; MLP vs CNN; YOLO detection of medical PPE (CPPE-5) with multi-seed controlled experiments, per-size recall analysis and annotation checks | [ncku-cv-deep-learning](https://github.com/ivylingchiang/ncku-cv-deep-learning) |
 
